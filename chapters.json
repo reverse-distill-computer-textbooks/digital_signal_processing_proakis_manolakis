@@ -1,0 +1,97 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Start"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Digital processing fundamentals",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Discrete sequences and systems",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. z-domain analysis",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Frequency analysis",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5 · LTI systems in the frequency domain",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6 · From analog sampling to reconstruction",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7 · Working with finite Fourier transforms",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8 · Computing Fourier coefficients efficiently",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9 · Implementing discrete-time filters",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10 · Designing digital filters",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11 · Processing at several sample rates",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12 · Filter banks and wavelet transforms",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Linear Prediction and Optimum Linear Filters",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Adaptive Filters",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Power Spectrum Estimation",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Appendix A. Random sequences for DSP experiments",
+    "part": "Appendices and references"
+  },
+  {
+    "file": "docs/app-b.md",
+    "title": "Appendix B. Transition-region checks for linear-phase FIR designs",
+    "part": "Appendices and references"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and references",
+    "part": "Appendices and references"
+  }
+]

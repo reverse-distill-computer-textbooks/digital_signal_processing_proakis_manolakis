@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="195" viewBox="0 0 650 195" role="img" aria-labelledby="t d">
+<title id="t">Testing an optimized DSP implementation</title><desc id="d">The same fixture enters an explicit reference and optimized algorithm; compare their outputs using the model’s tolerance.</desc>
+<rect width="650" height="195" rx="14" fill="#eaf4f9"/>
+<g fill="#fff" stroke="#134a69" stroke-width="2">
+<rect x="20" y="67" width="145" height="52" rx="9"/><rect x="229" y="22" width="180" height="52" rx="9"/><rect x="229" y="116" width="180" height="52" rx="9"/><rect x="478" y="67" width="151" height="52" rx="9"/>
+<path d="M165 93h31V48h28 M196 93v49h28 M409 48h35v45h29 M409 142h35V93" fill="none"/>
+</g><g fill="#163749" font-family="system-ui,sans-serif" text-anchor="middle" font-size="17">
+<text x="93" y="99">Test fixture</text><text x="319" y="54">Explicit reference</text><text x="319" y="148">Optimized path</text><text x="553" y="99">Compare outputs</text>
+</g></svg>
